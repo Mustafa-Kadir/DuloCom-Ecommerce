@@ -1,0 +1,91 @@
+body{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    margin:40px;
+}
+
+
+.loginContainer{
+    background-color: rgba(0,200,255);
+    width: 400px;
+    height: 450px;
+    border-radius: 15px;
+    margin-top: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+    color:#f9f9f9;
+    border: 1px soli white;
+}
+.inputt{
+    width: 300px;
+    border: 1px solid #f9f9f9;
+    box-shadow: 0px 6px 6px rgba(0,0,0,1);
+    color:white;
+  
+    height: 30px;
+    
+    border-radius: 10px;
+}
+.butonContainer{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    height: 40px;
+}
+
+
+
+
+/*responsive desing*/
+
+
+@media(max-width:599px){
+    
+      .login-container{
+        width: 300px;
+        height: 200px;
+        margin-top: 100px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        max-width: 200px;
+        margin: 40px;
+        margin-right: 40px;
+    }
+
+    .inputt{
+    width: 180px;
+    border: 1px solid #f9f9f9;
+    box-shadow: 0px 6px 6px rgba(0,0,0,1);
+    color:white;
+  
+    height: 30px;
+    
+    border-radius: 10px;
+}
+.butonContainer{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    height: 40px;
+}
+
+}
+
+@media(max-width:768px){
+    .login-container{
+        width: 300px;
+        height: 400px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    input{
+        width: 200px;
+        height: 30px;
+    }
+}
