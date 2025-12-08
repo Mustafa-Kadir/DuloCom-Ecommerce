@@ -3,6 +3,7 @@ This is one of the best emerging e-commerce platforms in Ethiopia, designed to o
 <img width="1181" height="613" alt="log" src="https://github.com/user-attachments/assets/75dfb776-eb15-44fc-9fc5-f960ae3fda42" />
 
 
+<img width="1361" height="672" alt="ddd" src="https://github.com/user-attachments/assets/4ce01fe1-20cd-4eef-8080-1a30898cb885" />
 
 
 <img width="1346" height="664" alt="snip3" src="https://github.com/user-attachments/assets/1e5ad184-118d-4e16-98b0-c8025e4336cc" />
