@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
@@ -57,3 +58,7 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+=======
+# DuloCom-Ecommerce
+This is one of the best emerging e-commerce platforms in Ethiopia, designed to offer a wide range of services by collaborating closely with merchants and buyers. It features a user-friendly interface that makes online shopping simple, fast, and accessible for everyone.
+>>>>>>> 1aae5a269c1e8c5998705ccbd39c932da002a98d
