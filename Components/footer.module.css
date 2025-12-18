@@ -1,0 +1,180 @@
+.allFooter {
+    display: flex;
+
+    background-color: rgba(0, 200, 255);
+    width: 100vw;
+    height: 400px;
+    margin-top: 100px;
+    color: #f6f6f6;
+}
+
+.footerContainer {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    margin: 60px;
+    background-color: rgba(0, 200, 255,1);
+    
+    height: 200px;
+}
+.footer {
+    width: 400px;
+    margin-left: 80px;
+}
+.footerFirst {
+    display: flex;
+    gap: 5px;
+    width: 400px;
+}
+.footerP {
+    color: #f9f9f9;
+}
+
+.copy {
+    color: #f9f9f9;
+  
+}
+p{
+    color:#f6f6f6;
+}
+
+@media(max-width:599px){
+    .allFooter{
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        border-radius: 10px;
+        background-color: rgba(0,200,255,1);
+        height: 900px;
+        width: 100vw;
+        
+       
+    }
+    .footerContainer{
+        display: flex;
+       
+        margin-left: 60px;
+
+        flex-direction: column;
+    }
+    .copy{
+        margin-top: 400px;
+        color:#f6f6f6;
+        margin-left: 100px;
+    }
+}
+
+
+
+@media (min-width: 600px) and (max-width: 767px) {
+    .allFooter {
+        display: flex;
+        gap: 5px;
+   
+        flex-direction: column;
+        color: #f6f6f6;
+        height: 800px;
+        width: 100vw;
+        
+    }
+    .footer {
+        display: flex;
+        flex-direction: column;
+        
+
+        justify-content: center;
+        align-items: center;
+        gap: 5px;
+        height: 400px;
+    }
+    .footerFirst {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+    }
+    
+    .footerContainer {
+        display: flex;
+        flex-direction: column;
+    
+        justify-content: center;
+        align-items: center;
+      
+        
+    }
+    .footerFirst {
+        display: flex;
+        flex-direction: column;
+        
+        justify-content: center;
+        align-items: center;
+        height: 400px;
+        gap: 5px;
+    }
+    .copy{
+        margin-top: 400px;
+        color:#f6f6f6;
+        margin-left: 130px;
+    }
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+    .allFooter {
+        width: 100vw;
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        height: 500px;
+        
+    }
+
+    .footerFirst {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        justify-content: center;
+        align-items: center;
+    }
+    .topH2{
+        position: fixed;
+        color:rgba(0,200,255,1);
+        margin-left: 200px;
+        display: flex;
+    }
+
+    .footer {
+        display: flex;
+        flex-direction: column;
+        width: 100vw;
+
+        gap: 5px;
+        height: 400px;
+    }
+    .footerFirst {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        
+    }
+     .copy{
+        margin-top: 60px;
+        color:#f6f6f6;
+        margin-left: 100px;
+    }
+}
+@media (min-width: 1024px) and (max-width: 1599px) {
+    .allFooter {
+        display: flex;
+        
+        height: 400px;
+        flex-direction: column;
+    }
+    .copy{
+        margin-top: 50px;
+        color:#f6f6f6;
+        margin-left: 400px;
+    }
+    .footerP{
+        cursor: pointer;
+    }
+}
