@@ -1,0 +1,41 @@
+.loadingContainer{
+    width: 100vw;
+    height: 400px;
+    display: flex;
+   
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap:20px;
+    background-color: white;
+
+}
+
+.loading{
+    width:20px;
+
+    height: 20px;
+    border-radius: 10px;
+    background-color: rgba(0,200,255,1);
+    animation:loaded 2s ease infinite;
+}
+@keyframes loaded{
+from {
+
+     width:10px;
+  border-radius: 5px;
+    height: 10px;
+    margin-left: 40px;
+    
+}
+to{
+
+        width:20px;
+  border-radius: 10px;
+    height: 20px;
+
+    margin-left: 0px;
+    
+     
+}
+}
